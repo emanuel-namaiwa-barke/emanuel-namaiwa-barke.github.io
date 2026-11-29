@@ -650,3 +650,12 @@ html.js-publications-ready #publications .pub-group:not(.is-active) {display:non
 .cv-overview-card a{color:var(--teal);text-underline-offset:3px;}
 @media(max-width:780px){.cv-highlights{grid-template-columns:repeat(2,minmax(0,1fr));}.cv-overview-grid{grid-template-columns:1fr;}}
 @media(max-width:480px){.cv-modern{padding-top:28px;}.cv-highlight{padding:15px 13px;}.cv-highlight strong{font-size:23px;}.cv-overview-card{padding:19px;}}
+
+/* Aperçu PDF du CV académique — lecture et téléchargement */
+.cv-pdf-section{margin:0 0 49px;scroll-margin-top:120px;}
+.cv-pdf-section h2{font:700 clamp(24px,3vw,30px)/1.25 Georgia,"Times New Roman",serif;margin:0 0 9px;color:var(--navy);}
+.cv-pdf-section>p{color:var(--muted);font-size:14px;margin:0 0 14px;}
+.cv-pdf-frame{height:min(850px,85vh);min-height:420px;background:#fff;border:1px solid var(--border);border-top:3px solid var(--sun);border-radius:9px;overflow:hidden;box-shadow:0 12px 35px rgba(38,36,34,.08);}
+.cv-pdf-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff;}
+.cv-pdf-section .cv-pdf-mobile-note{font-size:12px;margin-top:10px;}
+@media(max-width:600px){.cv-pdf-frame{height:560px;min-height:360px;}}
