@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr"><head>
+<html lang="fr">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Emanuel Namaiwa Barke">
-<meta name="description" content="Curriculum vitae académique d'Emanuel Namaiwa Barke, disponible sur demande.">
+<meta name="description" content="Curriculum vitae académique d’Emanuel Namaiwa Barke, docteur en sciences économiques et ATER au CRESE : recherche, publications et enseignement.">
 <title>Curriculum vitae | Emanuel Namaiwa Barke</title>
+<link rel="canonical" href="https://emanuel-namaiwa-barke.github.io/cv.html">
 <link rel="stylesheet" href="style.css">
-</head><body>
+</head>
+<body>
 <header><nav class="nav" aria-label="Navigation principale">
 <a class="brand" href="index.html">EMANUEL NAMAIWA BARKE</a>
 <div class="nav-links">
@@ -16,19 +19,73 @@
 <a href="engagement.html">Engagement associatif</a>
 <a href="cv.html" aria-current="page">CV</a>
 <a href="contact.html">Contact</a>
-</div><div class="lang-switch" aria-label="Choisir la langue / Choose language">
+</div>
+<div class="lang-switch" aria-label="Choisir la langue / Choose language">
 <a href="cv.html" lang="fr" aria-current="page">🇫🇷 <span>FR</span></a>
 <span class="lang-sep" aria-hidden="true">/</span>
 <a href="en/cv.html" lang="en">🇬🇧 <span>EN</span></a>
 </div></nav></header>
-<main class="subpage">
-<section id="curriculum-vitae" class="cv-request-section">
-<h1>Curriculum vitae</h1>
-<p class="cv-lead">Mon curriculum vitae académique détaillé est disponible <strong>sur demande</strong>.</p>
-<p>Pour les candidatures, les collaborations scientifiques ou toute demande professionnelle, vous pouvez me contacter directement par courriel. Je pourrai transmettre une version à jour du document après réception de votre demande.</p>
-<a class="button primary" href="mailto:emanuel.namaiwa_barke@univ-fcomte.fr?subject=Demande%20de%20CV%20academique">Demander mon CV par courriel</a>
-<p class="cv-small">Le document complet n'est pas proposé en téléchargement public sur ce site.</p>
+
+<main class="subpage cv-modern">
+<section class="cv-hero" aria-labelledby="cv-heading">
+<p class="cv-eyebrow">Parcours académique · Novembre 2026</p>
+<h1 id="cv-heading">Curriculum vitae</h1>
+<p class="cv-lead">Docteur en sciences économiques et attaché temporaire d’enseignement et de recherche (ATER) à l’Université Marie et Louis Pasteur, membre du Centre de recherche sur les stratégies économiques (CRESE), Besançon.</p>
+<p>Recherche en économie industrielle et microéconomie théorique, autour de la responsabilité sociale des entreprises, des asymétries d’information, des externalités de réseau et de l’organisation des marchés.</p>
+<div class="cv-cta">
+<a id="cv-download" class="button primary" href="CV_Emanuel_Namaiwa_Barke_public_2026.pdf" download hidden aria-label="Télécharger le curriculum vitae académique en PDF">Télécharger mon CV académique (PDF)</a>
+<a class="button secondary" href="mailto:emanuel.namaiwa_barke@univ-fcomte.fr?subject=Contact%20academique">Me contacter</a>
+</div>
+<p class="cv-download-status" id="cv-status" aria-live="polite">La version PDF publique est en cours de mise à disposition.</p>
+</section>
+
+<section class="cv-highlights" aria-label="Quelques repères">
+<div class="cv-highlight"><strong>2026</strong><span>Doctorat soutenu</span></div>
+<div class="cv-highlight"><strong>5 + 1</strong><span>Articles publiés + accepté à paraître</span></div>
+<div class="cv-highlight"><strong>177 h</strong><span>Travaux dirigés réalisés</span></div>
+<div class="cv-highlight"><strong>ATER</strong><span>Enseignement et recherche · UMLP</span></div>
+</section>
+
+<section class="cv-details" aria-labelledby="cv-overview-title">
+<h2 id="cv-overview-title">Aperçu du parcours</h2>
+<div class="cv-overview-grid">
+<article class="cv-overview-card">
+<h3>Formation et recherche</h3>
+<p>Doctorat en sciences économiques soutenu le <strong>27 novembre 2026</strong>, préparé en cotutelle entre l’Université Marie et Louis Pasteur (CRESE, France) et l’Université de Sousse (LAMIDED, Tunisie), sous la direction de Lionel Thomas et Khaireddine Jebsi.</p>
+<p>Thèse : <em>La responsabilité sociale des entreprises : entre asymétries d’information et externalités de réseau</em>.</p>
+</article>
+<article class="cv-overview-card">
+<h3>Publications scientifiques</h3>
+<p><strong>Cinq articles publiés</strong> dans des revues à comité de lecture en 2026 et <strong>un article accepté à paraître</strong> dans la <em>Revue d’économie politique</em>.</p>
+<p><a href="publications.html">Consulter les références et les liens de mes publications</a>.</p>
+</article>
+<article class="cv-overview-card">
+<h3>Enseignement universitaire</h3>
+<p><strong>177 heures de travaux dirigés réalisées</strong> en microéconomie, économétrie, statistiques et mathématiques, à l’Université de Sousse et à l’Université Marie et Louis Pasteur.</p>
+<p>Service d’ATER <strong>2026–2027 : 192 h ETD prévisionnelles</strong>, distinctes des heures déjà effectuées.</p>
+</article>
+<article class="cv-overview-card">
+<h3>Distinctions et responsabilités</h3>
+<p>Lauréat de la bourse d’excellence <strong>France Excellence Eiffel</strong> (2024–2026), prix du doyen de la FSEGS (2019 et 2021) et mobilité universitaire Erasmus+ à Nice (2019–2020).</p>
+<p>Participation aux activités scientifiques et collectives du CRESE et du LAMIDED.</p>
+</article>
+</div>
 </section>
 </main>
 <footer>© 2026 Emanuel Namaiwa Barke · Site web académique personnel</footer>
-</body></html>
+<script>
+(function () {
+  const link = document.getElementById('cv-download');
+  const status = document.getElementById('cv-status');
+  fetch(link.getAttribute('href'), { method: 'HEAD', cache: 'no-store' })
+    .then(response => {
+      if (response.ok) {
+        link.hidden = false;
+        status.textContent = 'CV académique en français · PDF, 3 pages · version publique de novembre 2026.';
+      }
+    })
+    .catch(() => { /* Le contact par courriel reste accessible. */ });
+})();
+</script>
+</body>
+</html>
