@@ -33,9 +33,9 @@
 <p class="cv-lead">Docteur en sciences économiques et attaché temporaire d’enseignement et de recherche (ATER) à l’Université Marie et Louis Pasteur, membre du Centre de recherche sur les stratégies économiques (CRESE), Besançon.</p>
 <p>Recherche en économie industrielle et microéconomie théorique, autour de la responsabilité sociale des entreprises, des asymétries d’information, des externalités de réseau et de l’organisation des marchés.</p>
 <div class="cv-cta">
-<a id="cv-view" class="button primary" href="CV_NAMAIWA_BARKE.pdf" target="_blank" rel="noopener" aria-label="Consulter et télécharger mon CV académique au format PDF">Consulter et télécharger mon CV (PDF)</a>
+<a id="cv-view" class="button primary" href="CV_NAMAIWA_BARKE_FR.pdf" target="_blank" rel="noopener" hidden aria-label="Consulter et télécharger mon CV académique au format PDF">Consulter et télécharger mon CV (PDF)</a>
 </div>
-<p class="cv-download-status" id="cv-status">CV académique en français · 3 pages · lecture en ligne et téléchargement PDF.</p>
+<p class="cv-download-status" id="cv-status">Mise à jour de la version française du CV en cours.</p>
 </section>
 
 <section class="cv-highlights" aria-label="Quelques repères">
@@ -45,11 +45,11 @@
 <div class="cv-highlight"><strong>ATER</strong><span>Enseignement et recherche · UMLP</span></div>
 </section>
 
-<section id="cv-pdf-section" class="cv-pdf-section" aria-labelledby="cv-pdf-title">
+<section id="cv-pdf-section" class="cv-pdf-section" aria-labelledby="cv-pdf-title" hidden>
 <h2 id="cv-pdf-title">Consulter mon CV académique</h2>
 <p>Version française du curriculum vitae · Novembre 2026 · 3 pages.</p>
 <div class="cv-pdf-frame">
-<iframe id="cv-pdf-frame" src="CV_NAMAIWA_BARKE.pdf#toolbar=1&amp;navpanes=0&amp;view=FitH" title="Aperçu du CV académique d'Emanuel Namaiwa Barke" loading="lazy"></iframe>
+<iframe id="cv-pdf-frame" title="Aperçu du CV académique d'Emanuel Namaiwa Barke" loading="lazy"></iframe>
 </div>
 <p class="cv-pdf-mobile-note">Si l'aperçu ne s'affiche pas sur votre appareil, utilisez le bouton « Consulter et télécharger mon CV (PDF) » pour l'ouvrir dans un nouvel onglet.</p>
 </section>
@@ -81,5 +81,23 @@
 </section>
 </main>
 <footer>© 2026 Emanuel Namaiwa Barke · Site web académique personnel</footer>
+<script>
+(function () {
+  const link = document.getElementById('cv-view');
+  const status = document.getElementById('cv-status');
+  const section = document.getElementById('cv-pdf-section');
+  const iframe = document.getElementById('cv-pdf-frame');
+  const url = link.getAttribute('href');
+  fetch(url, { method: 'HEAD', cache: 'no-store' })
+    .then(response => {
+      if (!response.ok || !/pdf/i.test(response.headers.get('content-type') || '')) return;
+      link.hidden = false;
+      section.hidden = false;
+      iframe.src = url + '#toolbar=1&navpanes=0&view=FitH';
+      status.textContent = 'CV académique français · 3 pages · consultation et téléchargement PDF.';
+    })
+    .catch(() => {});
+})();
+</script>
 </body>
 </html>
