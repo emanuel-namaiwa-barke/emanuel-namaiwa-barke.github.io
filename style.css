@@ -625,3 +625,28 @@ html.js-publications-ready #publications .pub-group:not(.is-active) {display:non
 /* Harmonisation CV 2026 : traits et états de navigation en jaune doré */
 .nav-links a[aria-current="page"] { border-bottom-color: var(--sun); text-decoration-color: var(--sun); }
 .nav-links a:focus-visible, .lang-switch a:focus-visible, .button:focus-visible { outline: 2px solid var(--sun); outline-offset: 3px; }
+
+/* CV public 2026 : parcours académique harmonisé avec la palette gold */
+.cv-modern{padding-top:46px;padding-bottom:82px;}
+.cv-modern [hidden]{display:none!important;}
+.cv-hero{max-width:940px;margin:0 0 34px;}
+.cv-eyebrow{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);margin:0 0 12px;}
+.cv-hero h1{font-size:clamp(35px,4.8vw,52px);line-height:1.15;margin:0 0 19px;}
+.cv-hero .cv-lead{font-family:Georgia,"Times New Roman",serif;font-size:clamp(18px,2vw,22px);line-height:1.52;color:var(--navy);margin:0 0 18px;}
+.cv-hero>p:not(.cv-eyebrow):not(.cv-lead):not(.cv-download-status){max-width:840px;}
+.cv-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px;align-items:center;}
+.cv-cta .button{margin:0;}
+.cv-download-status{font-size:13px;color:var(--muted);margin-top:13px;}
+.cv-highlights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0 49px;}
+.cv-highlight{padding:19px 17px;background:#fff;border:1px solid var(--border);border-top:3px solid var(--sun);border-radius:7px;}
+.cv-highlight strong{font:700 27px/1.2 Georgia,"Times New Roman",serif;color:var(--teal);display:block;margin-bottom:7px;}
+.cv-highlight span{font-size:13px;line-height:1.5;color:var(--muted);}
+.cv-details h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;line-height:1.25;margin:0 0 21px;}
+.cv-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;}
+.cv-overview-card{padding:24px 25px;border:1px solid var(--border);border-left:3px solid var(--sun);border-radius:8px;background:#fff;}
+.cv-overview-card h3{font-size:17px;margin:0 0 10px;color:var(--navy);}
+.cv-overview-card p{font-size:14px;line-height:1.75;margin:0 0 9px;}
+.cv-overview-card p:last-child{margin-bottom:0;}
+.cv-overview-card a{color:var(--teal);text-underline-offset:3px;}
+@media(max-width:780px){.cv-highlights{grid-template-columns:repeat(2,minmax(0,1fr));}.cv-overview-grid{grid-template-columns:1fr;}}
+@media(max-width:480px){.cv-modern{padding-top:28px;}.cv-highlight{padding:15px 13px;}.cv-highlight strong{font-size:23px;}.cv-overview-card{padding:19px;}}
