@@ -33,7 +33,8 @@
 <p class="cv-lead">Docteur en sciences économiques et attaché temporaire d’enseignement et de recherche (ATER) à l’Université Marie et Louis Pasteur, membre du Centre de recherche sur les stratégies économiques (CRESE), Besançon.</p>
 <p>Recherche en économie industrielle et microéconomie théorique, autour de la responsabilité sociale des entreprises, des asymétries d’information, des externalités de réseau et de l’organisation des marchés.</p>
 <div class="cv-cta">
-<a id="cv-download" class="button primary" href="CV_Emanuel_Namaiwa_Barke_public_2026.pdf" download hidden aria-label="Télécharger le curriculum vitae académique en PDF">Télécharger mon CV académique (PDF)</a>
+<a id="cv-view" class="button secondary" href="CV_Emanuel_Namaiwa_Barke_public_2026.pdf" target="_blank" rel="noopener" hidden>Consulter mon CV (PDF)</a>
+<a id="cv-download" class="button primary" href="CV_Emanuel_Namaiwa_Barke_public_2026.pdf" download hidden aria-label="Télécharger le curriculum vitae académique en PDF">Télécharger mon CV (PDF)</a>
 <a class="button secondary" href="mailto:emanuel.namaiwa_barke@univ-fcomte.fr?subject=Contact%20academique">Me contacter</a>
 </div>
 <p class="cv-download-status" id="cv-status" aria-live="polite">La version PDF publique est en cours de mise à disposition.</p>
@@ -44,6 +45,15 @@
 <div class="cv-highlight"><strong>5 + 1</strong><span>Articles publiés + accepté à paraître</span></div>
 <div class="cv-highlight"><strong>177 h</strong><span>Travaux dirigés réalisés</span></div>
 <div class="cv-highlight"><strong>ATER</strong><span>Enseignement et recherche · UMLP</span></div>
+</section>
+
+<section id="cv-pdf-section" class="cv-pdf-section" aria-labelledby="cv-pdf-title" hidden>
+<h2 id="cv-pdf-title">Consulter mon CV académique</h2>
+<p>Version française du curriculum vitae · Novembre 2026 · 3 pages.</p>
+<div class="cv-pdf-frame">
+<iframe id="cv-pdf-frame" title="Aperçu du CV académique d'Emanuel Namaiwa Barke" loading="lazy"></iframe>
+</div>
+<p class="cv-pdf-mobile-note">Si l'aperçu ne s'affiche pas sur votre appareil, utilisez le bouton « Consulter mon CV (PDF) » pour l'ouvrir dans un nouvel onglet.</p>
 </section>
 
 <section class="cv-details" aria-labelledby="cv-overview-title">
@@ -75,16 +85,22 @@
 <footer>© 2026 Emanuel Namaiwa Barke · Site web académique personnel</footer>
 <script>
 (function () {
-  const link = document.getElementById('cv-download');
+  const download = document.getElementById('cv-download');
+  const view = document.getElementById('cv-view');
+  const section = document.getElementById('cv-pdf-section');
+  const preview = document.getElementById('cv-pdf-frame');
   const status = document.getElementById('cv-status');
-  fetch(link.getAttribute('href'), { method: 'HEAD', cache: 'no-store' })
+  const url = download.getAttribute('href');
+  fetch(url, { method: 'HEAD', cache: 'no-store' })
     .then(response => {
-      if (response.ok) {
-        link.hidden = false;
-        status.textContent = 'CV académique en français · PDF, 3 pages · version publique de novembre 2026.';
-      }
+      if (!response.ok || !/pdf/i.test(response.headers.get('content-type') || 'application/pdf')) return;
+      download.hidden = false;
+      view.hidden = false;
+      section.hidden = false;
+      preview.src = url + '#toolbar=1&navpanes=0&view=FitH';
+      status.textContent = 'CV académique français · 3 pages · lecture en ligne ou téléchargement PDF.';
     })
-    .catch(() => { /* Le contact par courriel reste accessible. */ });
+    .catch(() => { /* Le CV n'est pas encore déposé dans GitHub. */ });
 })();
 </script>
 </body>
